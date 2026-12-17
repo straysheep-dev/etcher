@@ -31,7 +31,7 @@
         "react-i18next": "13.5.0",
         "redux": "4.2.1",
         "rendition": "35.1.2",
-        "semver": "7.5.4",
+        "semver": "7.8.6",
         "styled-components": "5.3.6",
         "sys-class-rgb-led": "3.0.1",
         "uuid": "9.0.1"
@@ -773,7 +773,9 @@
       }
     },
     "node_modules/@babel/core/node_modules/semver": {
-      "version": "6.3.1",
+      "version": "6.3.2",
+      "resolved": "https://registry.npmjs.org/semver/-/semver-6.3.2.tgz",
+      "integrity": "sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ==",
       "license": "ISC",
       "bin": {
         "semver": "bin/semver.js"
@@ -829,7 +831,9 @@
       }
     },
     "node_modules/@babel/helper-compilation-targets/node_modules/semver": {
-      "version": "6.3.1",
+      "version": "6.3.2",
+      "resolved": "https://registry.npmjs.org/semver/-/semver-6.3.2.tgz",
+      "integrity": "sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ==",
       "license": "ISC",
       "bin": {
         "semver": "bin/semver.js"
@@ -858,7 +862,9 @@
       }
     },
     "node_modules/@babel/helper-create-class-features-plugin/node_modules/semver": {
-      "version": "6.3.1",
+      "version": "6.3.2",
+      "resolved": "https://registry.npmjs.org/semver/-/semver-6.3.2.tgz",
+      "integrity": "sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ==",
       "dev": true,
       "license": "ISC",
       "bin": {
@@ -882,7 +888,9 @@
       }
     },
     "node_modules/@babel/helper-create-regexp-features-plugin/node_modules/semver": {
-      "version": "6.3.1",
+      "version": "6.3.2",
+      "resolved": "https://registry.npmjs.org/semver/-/semver-6.3.2.tgz",
+      "integrity": "sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ==",
       "dev": true,
       "license": "ISC",
       "bin": {
@@ -2331,7 +2339,9 @@
       }
     },
     "node_modules/@babel/preset-env/node_modules/semver": {
-      "version": "6.3.1",
+      "version": "6.3.2",
+      "resolved": "https://registry.npmjs.org/semver/-/semver-6.3.2.tgz",
+      "integrity": "sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ==",
       "dev": true,
       "license": "ISC",
       "bin": {
@@ -2730,7 +2740,9 @@
       }
     },
     "node_modules/@electron-forge/cli/node_modules/@electron/get/node_modules/semver": {
-      "version": "6.3.1",
+      "version": "6.3.2",
+      "resolved": "https://registry.npmjs.org/semver/-/semver-6.3.2.tgz",
+      "integrity": "sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ==",
       "dev": true,
       "license": "ISC",
       "bin": {
@@ -3101,7 +3113,9 @@
       }
     },
     "node_modules/@electron-forge/core/node_modules/@electron/get/node_modules/semver": {
-      "version": "6.3.1",
+      "version": "6.3.2",
+      "resolved": "https://registry.npmjs.org/semver/-/semver-6.3.2.tgz",
+      "integrity": "sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ==",
       "dev": true,
       "license": "ISC",
       "bin": {
@@ -3978,7 +3992,9 @@
       }
     },
     "node_modules/@electron/get/node_modules/semver": {
-      "version": "6.3.1",
+      "version": "6.3.2",
+      "resolved": "https://registry.npmjs.org/semver/-/semver-6.3.2.tgz",
+      "integrity": "sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ==",
       "license": "ISC",
       "bin": {
         "semver": "bin/semver.js"
@@ -4152,7 +4168,9 @@
       }
     },
     "node_modules/@electron/packager/node_modules/@electron/get/node_modules/semver": {
-      "version": "6.3.1",
+      "version": "6.3.2",
+      "resolved": "https://registry.npmjs.org/semver/-/semver-6.3.2.tgz",
+      "integrity": "sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ==",
       "dev": true,
       "license": "ISC",
       "bin": {
@@ -7305,7 +7323,9 @@
       }
     },
     "node_modules/appdmg/node_modules/semver": {
-      "version": "5.7.2",
+      "version": "5.7.3",
+      "resolved": "https://registry.npmjs.org/semver/-/semver-5.7.3.tgz",
+      "integrity": "sha512-kM18BPOqTi0+TB68703/GJRpAML5Me+IDQsR1J26YB3EFKKNEyHIVZuWDX7+WKQB3tHwDwgk24BfhdpWUbytvQ==",
       "dev": true,
       "license": "ISC",
       "optional": true,
@@ -7736,7 +7756,9 @@
       }
     },
     "node_modules/babel-plugin-polyfill-corejs2/node_modules/semver": {
-      "version": "6.3.1",
+      "version": "6.3.2",
+      "resolved": "https://registry.npmjs.org/semver/-/semver-6.3.2.tgz",
+      "integrity": "sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ==",
       "dev": true,
       "license": "ISC",
       "bin": {
@@ -10133,7 +10155,9 @@
       }
     },
     "node_modules/editorconfig/node_modules/semver": {
-      "version": "5.7.2",
+      "version": "5.7.3",
+      "resolved": "https://registry.npmjs.org/semver/-/semver-5.7.3.tgz",
+      "integrity": "sha512-kM18BPOqTi0+TB68703/GJRpAML5Me+IDQsR1J26YB3EFKKNEyHIVZuWDX7+WKQB3tHwDwgk24BfhdpWUbytvQ==",
       "license": "ISC",
       "bin": {
         "semver": "bin/semver"
@@ -11062,10 +11086,11 @@
       }
     },
     "node_modules/eslint-plugin-react/node_modules/semver": {
-      "version": "6.3.1",
-      "resolved": "https://registry.npmjs.org/semver/-/semver-6.3.1.tgz",
-      "integrity": "sha512-BR7VvDCVHO+q2xBEWskxS6DJE1qRnb7DxzUrogb71CWoSficBxYsiAGd+Kl0mmq/MprG9yArRkyrQxTO6XjMzA==",
+      "version": "6.3.2",
+      "resolved": "https://registry.npmjs.org/semver/-/semver-6.3.2.tgz",
+      "integrity": "sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ==",
       "dev": true,
+      "license": "ISC",
       "bin": {
         "semver": "bin/semver.js"
       }
@@ -15000,7 +15025,9 @@
       }
     },
     "node_modules/libnpx/node_modules/semver": {
-      "version": "5.7.2",
+      "version": "5.7.3",
+      "resolved": "https://registry.npmjs.org/semver/-/semver-5.7.3.tgz",
+      "integrity": "sha512-kM18BPOqTi0+TB68703/GJRpAML5Me+IDQsR1J26YB3EFKKNEyHIVZuWDX7+WKQB3tHwDwgk24BfhdpWUbytvQ==",
       "license": "ISC",
       "bin": {
         "semver": "bin/semver"
@@ -15654,7 +15681,9 @@
       }
     },
     "node_modules/make-dir/node_modules/semver": {
-      "version": "6.3.1",
+      "version": "6.3.2",
+      "resolved": "https://registry.npmjs.org/semver/-/semver-6.3.2.tgz",
+      "integrity": "sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ==",
       "license": "ISC",
       "bin": {
         "semver": "bin/semver.js"
@@ -16789,7 +16818,9 @@
       }
     },
     "node_modules/mountutils/node_modules/semver": {
-      "version": "5.7.2",
+      "version": "5.7.3",
+      "resolved": "https://registry.npmjs.org/semver/-/semver-5.7.3.tgz",
+      "integrity": "sha512-kM18BPOqTi0+TB68703/GJRpAML5Me+IDQsR1J26YB3EFKKNEyHIVZuWDX7+WKQB3tHwDwgk24BfhdpWUbytvQ==",
       "license": "ISC",
       "bin": {
         "semver": "bin/semver"
@@ -16963,7 +16994,9 @@
       }
     },
     "node_modules/mrm-core/node_modules/semver": {
-      "version": "6.3.1",
+      "version": "6.3.2",
+      "resolved": "https://registry.npmjs.org/semver/-/semver-6.3.2.tgz",
+      "integrity": "sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ==",
       "license": "ISC",
       "bin": {
         "semver": "bin/semver.js"
@@ -17382,7 +17415,9 @@
       }
     },
     "node_modules/normalize-package-data/node_modules/semver": {
-      "version": "5.7.2",
+      "version": "5.7.3",
+      "resolved": "https://registry.npmjs.org/semver/-/semver-5.7.3.tgz",
+      "integrity": "sha512-kM18BPOqTi0+TB68703/GJRpAML5Me+IDQsR1J26YB3EFKKNEyHIVZuWDX7+WKQB3tHwDwgk24BfhdpWUbytvQ==",
       "dev": true,
       "license": "ISC",
       "bin": {
@@ -17418,7 +17453,9 @@
       }
     },
     "node_modules/npm-package-arg/node_modules/semver": {
-      "version": "5.7.2",
+      "version": "5.7.3",
+      "resolved": "https://registry.npmjs.org/semver/-/semver-5.7.3.tgz",
+      "integrity": "sha512-kM18BPOqTi0+TB68703/GJRpAML5Me+IDQsR1J26YB3EFKKNEyHIVZuWDX7+WKQB3tHwDwgk24BfhdpWUbytvQ==",
       "license": "ISC",
       "bin": {
         "semver": "bin/semver"
@@ -18008,7 +18045,9 @@
       }
     },
     "node_modules/package-json/node_modules/semver": {
-      "version": "6.3.1",
+      "version": "6.3.2",
+      "resolved": "https://registry.npmjs.org/semver/-/semver-6.3.2.tgz",
+      "integrity": "sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ==",
       "license": "ISC",
       "bin": {
         "semver": "bin/semver.js"
@@ -20189,11 +20228,10 @@
       }
     },
     "node_modules/semver": {
-      "version": "7.5.4",
+      "version": "7.8.6",
+      "resolved": "https://registry.npmjs.org/semver/-/semver-7.8.6.tgz",
+      "integrity": "sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==",
       "license": "ISC",
-      "dependencies": {
-        "lru-cache": "^6.0.0"
-      },
       "bin": {
         "semver": "bin/semver.js"
       },
@@ -20217,7 +20255,9 @@
       }
     },
     "node_modules/semver-diff/node_modules/semver": {
-      "version": "6.3.1",
+      "version": "6.3.2",
+      "resolved": "https://registry.npmjs.org/semver/-/semver-6.3.2.tgz",
+      "integrity": "sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ==",
       "license": "ISC",
       "bin": {
         "semver": "bin/semver.js"
@@ -20226,20 +20266,6 @@
     "node_modules/semver-utils": {
       "version": "1.1.4",
       "license": "APACHEv2"
-    },
-    "node_modules/semver/node_modules/lru-cache": {
-      "version": "6.0.0",
-      "license": "ISC",
-      "dependencies": {
-        "yallist": "^4.0.0"
-      },
-      "engines": {
-        "node": ">=10"
-      }
-    },
-    "node_modules/semver/node_modules/yallist": {
-      "version": "4.0.0",
-      "license": "ISC"
     },
     "node_modules/send": {
       "version": "0.18.0",
@@ -22489,7 +22515,9 @@
       }
     },
     "node_modules/username/node_modules/semver": {
-      "version": "5.7.2",
+      "version": "5.7.3",
+      "resolved": "https://registry.npmjs.org/semver/-/semver-5.7.3.tgz",
+      "integrity": "sha512-kM18BPOqTi0+TB68703/GJRpAML5Me+IDQsR1J26YB3EFKKNEyHIVZuWDX7+WKQB3tHwDwgk24BfhdpWUbytvQ==",
       "dev": true,
       "license": "ISC",
       "bin": {
@@ -23461,7 +23489,9 @@
       }
     },
     "node_modules/yarn-or-npm/node_modules/semver": {
-      "version": "5.7.2",
+      "version": "5.7.3",
+      "resolved": "https://registry.npmjs.org/semver/-/semver-5.7.3.tgz",
+      "integrity": "sha512-kM18BPOqTi0+TB68703/GJRpAML5Me+IDQsR1J26YB3EFKKNEyHIVZuWDX7+WKQB3tHwDwgk24BfhdpWUbytvQ==",
       "dev": true,
       "license": "ISC",
       "bin": {
@@ -24093,7 +24123,9 @@
       },
       "dependencies": {
         "semver": {
-          "version": "6.3.1"
+          "version": "6.3.2",
+          "resolved": "https://registry.npmjs.org/semver/-/semver-6.3.2.tgz",
+          "integrity": "sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ=="
         }
       }
     },
@@ -24132,7 +24164,9 @@
       },
       "dependencies": {
         "semver": {
-          "version": "6.3.1"
+          "version": "6.3.2",
+          "resolved": "https://registry.npmjs.org/semver/-/semver-6.3.2.tgz",
+          "integrity": "sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ=="
         }
       }
     },
@@ -24152,7 +24186,9 @@
       },
       "dependencies": {
         "semver": {
-          "version": "6.3.1",
+          "version": "6.3.2",
+          "resolved": "https://registry.npmjs.org/semver/-/semver-6.3.2.tgz",
+          "integrity": "sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ==",
           "dev": true
         }
       }
@@ -24167,7 +24203,9 @@
       },
       "dependencies": {
         "semver": {
-          "version": "6.3.1",
+          "version": "6.3.2",
+          "resolved": "https://registry.npmjs.org/semver/-/semver-6.3.2.tgz",
+          "integrity": "sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ==",
           "dev": true
         }
       }
@@ -25004,7 +25042,9 @@
       },
       "dependencies": {
         "semver": {
-          "version": "6.3.1",
+          "version": "6.3.2",
+          "resolved": "https://registry.npmjs.org/semver/-/semver-6.3.2.tgz",
+          "integrity": "sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ==",
           "dev": true
         }
       }
@@ -25288,7 +25328,9 @@
               }
             },
             "semver": {
-              "version": "6.3.1",
+              "version": "6.3.2",
+              "resolved": "https://registry.npmjs.org/semver/-/semver-6.3.2.tgz",
+              "integrity": "sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ==",
               "dev": true
             },
             "universalify": {
@@ -25440,7 +25482,9 @@
               }
             },
             "semver": {
-              "version": "6.3.1",
+              "version": "6.3.2",
+              "resolved": "https://registry.npmjs.org/semver/-/semver-6.3.2.tgz",
+              "integrity": "sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ==",
               "dev": true
             }
           }
@@ -26102,7 +26146,9 @@
       },
       "dependencies": {
         "semver": {
-          "version": "6.3.1"
+          "version": "6.3.2",
+          "resolved": "https://registry.npmjs.org/semver/-/semver-6.3.2.tgz",
+          "integrity": "sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ=="
         }
       }
     },
@@ -26224,7 +26270,9 @@
               }
             },
             "semver": {
-              "version": "6.3.1",
+              "version": "6.3.2",
+              "resolved": "https://registry.npmjs.org/semver/-/semver-6.3.2.tgz",
+              "integrity": "sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ==",
               "dev": true
             }
           }
@@ -28361,7 +28409,9 @@
           "optional": true
         },
         "semver": {
-          "version": "5.7.2",
+          "version": "5.7.3",
+          "resolved": "https://registry.npmjs.org/semver/-/semver-5.7.3.tgz",
+          "integrity": "sha512-kM18BPOqTi0+TB68703/GJRpAML5Me+IDQsR1J26YB3EFKKNEyHIVZuWDX7+WKQB3tHwDwgk24BfhdpWUbytvQ==",
           "dev": true,
           "optional": true
         },
@@ -28655,7 +28705,9 @@
       },
       "dependencies": {
         "semver": {
-          "version": "6.3.1",
+          "version": "6.3.2",
+          "resolved": "https://registry.npmjs.org/semver/-/semver-6.3.2.tgz",
+          "integrity": "sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ==",
           "dev": true
         }
       }
@@ -30202,7 +30254,9 @@
           }
         },
         "semver": {
-          "version": "5.7.2"
+          "version": "5.7.3",
+          "resolved": "https://registry.npmjs.org/semver/-/semver-5.7.3.tgz",
+          "integrity": "sha512-kM18BPOqTi0+TB68703/GJRpAML5Me+IDQsR1J26YB3EFKKNEyHIVZuWDX7+WKQB3tHwDwgk24BfhdpWUbytvQ=="
         },
         "yallist": {
           "version": "2.1.2"
@@ -30993,9 +31047,9 @@
           }
         },
         "semver": {
-          "version": "6.3.1",
-          "resolved": "https://registry.npmjs.org/semver/-/semver-6.3.1.tgz",
-          "integrity": "sha512-BR7VvDCVHO+q2xBEWskxS6DJE1qRnb7DxzUrogb71CWoSficBxYsiAGd+Kl0mmq/MprG9yArRkyrQxTO6XjMzA==",
+          "version": "6.3.2",
+          "resolved": "https://registry.npmjs.org/semver/-/semver-6.3.2.tgz",
+          "integrity": "sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ==",
           "dev": true
         }
       }
@@ -33340,7 +33394,9 @@
           }
         },
         "semver": {
-          "version": "5.7.2"
+          "version": "5.7.3",
+          "resolved": "https://registry.npmjs.org/semver/-/semver-5.7.3.tgz",
+          "integrity": "sha512-kM18BPOqTi0+TB68703/GJRpAML5Me+IDQsR1J26YB3EFKKNEyHIVZuWDX7+WKQB3tHwDwgk24BfhdpWUbytvQ=="
         },
         "semver-diff": {
           "version": "2.1.0",
@@ -33775,7 +33831,9 @@
       },
       "dependencies": {
         "semver": {
-          "version": "6.3.1"
+          "version": "6.3.2",
+          "resolved": "https://registry.npmjs.org/semver/-/semver-6.3.2.tgz",
+          "integrity": "sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ=="
         }
       }
     },
@@ -34525,7 +34583,9 @@
           }
         },
         "semver": {
-          "version": "5.7.2"
+          "version": "5.7.3",
+          "resolved": "https://registry.npmjs.org/semver/-/semver-5.7.3.tgz",
+          "integrity": "sha512-kM18BPOqTi0+TB68703/GJRpAML5Me+IDQsR1J26YB3EFKKNEyHIVZuWDX7+WKQB3tHwDwgk24BfhdpWUbytvQ=="
         },
         "simple-get": {
           "version": "2.8.2",
@@ -34654,7 +34714,9 @@
           }
         },
         "semver": {
-          "version": "6.3.1"
+          "version": "6.3.2",
+          "resolved": "https://registry.npmjs.org/semver/-/semver-6.3.2.tgz",
+          "integrity": "sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ=="
         },
         "strip-bom": {
           "version": "4.0.0"
@@ -34934,7 +34996,9 @@
       },
       "dependencies": {
         "semver": {
-          "version": "5.7.2",
+          "version": "5.7.3",
+          "resolved": "https://registry.npmjs.org/semver/-/semver-5.7.3.tgz",
+          "integrity": "sha512-kM18BPOqTi0+TB68703/GJRpAML5Me+IDQsR1J26YB3EFKKNEyHIVZuWDX7+WKQB3tHwDwgk24BfhdpWUbytvQ==",
           "dev": true
         }
       }
@@ -34956,7 +35020,9 @@
       },
       "dependencies": {
         "semver": {
-          "version": "5.7.2"
+          "version": "5.7.3",
+          "resolved": "https://registry.npmjs.org/semver/-/semver-5.7.3.tgz",
+          "integrity": "sha512-kM18BPOqTi0+TB68703/GJRpAML5Me+IDQsR1J26YB3EFKKNEyHIVZuWDX7+WKQB3tHwDwgk24BfhdpWUbytvQ=="
         }
       }
     },
@@ -35327,7 +35393,9 @@
           }
         },
         "semver": {
-          "version": "6.3.1"
+          "version": "6.3.2",
+          "resolved": "https://registry.npmjs.org/semver/-/semver-6.3.2.tgz",
+          "integrity": "sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ=="
         },
         "url-parse-lax": {
           "version": "3.0.0",
@@ -36752,21 +36820,9 @@
       }
     },
     "semver": {
-      "version": "7.5.4",
-      "requires": {
-        "lru-cache": "^6.0.0"
-      },
-      "dependencies": {
-        "lru-cache": {
-          "version": "6.0.0",
-          "requires": {
-            "yallist": "^4.0.0"
-          }
-        },
-        "yallist": {
-          "version": "4.0.0"
-        }
-      }
+      "version": "7.8.6",
+      "resolved": "https://registry.npmjs.org/semver/-/semver-7.8.6.tgz",
+      "integrity": "sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw=="
     },
     "semver-compare": {
       "version": "1.0.0",
@@ -36779,7 +36835,9 @@
       },
       "dependencies": {
         "semver": {
-          "version": "6.3.1"
+          "version": "6.3.2",
+          "resolved": "https://registry.npmjs.org/semver/-/semver-6.3.2.tgz",
+          "integrity": "sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ=="
         }
       }
     },
@@ -38210,7 +38268,9 @@
           "dev": true
         },
         "semver": {
-          "version": "5.7.2",
+          "version": "5.7.3",
+          "resolved": "https://registry.npmjs.org/semver/-/semver-5.7.3.tgz",
+          "integrity": "sha512-kM18BPOqTi0+TB68703/GJRpAML5Me+IDQsR1J26YB3EFKKNEyHIVZuWDX7+WKQB3tHwDwgk24BfhdpWUbytvQ==",
           "dev": true
         },
         "shebang-command": {
@@ -38849,7 +38909,9 @@
           "dev": true
         },
         "semver": {
-          "version": "5.7.2",
+          "version": "5.7.3",
+          "resolved": "https://registry.npmjs.org/semver/-/semver-5.7.3.tgz",
+          "integrity": "sha512-kM18BPOqTi0+TB68703/GJRpAML5Me+IDQsR1J26YB3EFKKNEyHIVZuWDX7+WKQB3tHwDwgk24BfhdpWUbytvQ==",
           "dev": true
         },
         "shebang-command": {
